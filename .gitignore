@@ -1,0 +1,4 @@
+/bin/
+/suspects/
+*.test
+coverage.out
