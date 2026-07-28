@@ -2,5 +2,6 @@ alpine-baselayout
 alpine-keys
 alpine-release
 apk-tools
+build-base
 busybox
 musl-utils
